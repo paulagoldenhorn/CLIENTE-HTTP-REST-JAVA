@@ -1,4 +1,4 @@
-# Cliente HTTP Java
+# Cliente HTTP REST
 
 **Trabajo Práctico Final de la materia Laboratorio I.**
 
